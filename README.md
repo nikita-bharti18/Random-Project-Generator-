@@ -110,7 +110,7 @@ Example:
 
 ## Author
 
-Nikita Bharti
+Nikita Bharti 
 
 ---
 
