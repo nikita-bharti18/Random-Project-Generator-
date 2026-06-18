@@ -106,13 +106,7 @@ Example:
 ![Project Screenshot](screenshot.png)
 ```
 
----
 
-## Author
-
-Nikita Bharti 
-
----
 
 ## Resume Description
 
@@ -135,4 +129,13 @@ Developed a Random Project Generator web application using HTML, CSS, and JavaSc
 - JavaScript Logic
 - Responsive Web Design
 - User Interface Development
+
+---
+
+## Author
+
+Nikita Bharti 
+
+---
+
 
